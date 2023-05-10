@@ -1,3 +1,4 @@
+
 |**Identificador**: HU001|
 |------------|
 |**Nombre**: Barra de búsqueda de libros.|
