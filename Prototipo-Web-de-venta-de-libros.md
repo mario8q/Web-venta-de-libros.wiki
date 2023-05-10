@@ -1,3 +1,3 @@
-Flow: https://www.figma.com/proto/UyiJVcs2UMgHym0n6f0kQ2/Web-venta-de-libros?type=design&node-id=9-389&scaling=min-zoom&page-id=0%3A1&starting-point-node-id=9%3A389
+Flow: https://www.figma.com/proto/UyiJVcs2UMgHym0n6f0kQ2/Web-venta-de-libros?type=design&node-id=9-389&scaling=min-zoom&page-id=0%3A1&starting-point-node-id=9%3A389  
 
-Draft: https://www.figma.com/file/UyiJVcs2UMgHym0n6f0kQ2/Web-venta-de-libros?type=design&node-id=9%3A389&t=HtLeZ5qkUlZUoZJP-1
+Draft: https://www.figma.com/file/UyiJVcs2UMgHym0n6f0kQ2/Web-venta-de-libros?type=design&node-id=0%3A1&t=rwmOHTYQ8qZFVZX8-1
