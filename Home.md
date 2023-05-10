@@ -6,7 +6,7 @@ REQUISITOS FUNCIONALES - HISTORIAS DE USUARIO
 
 **RF001 Búsqueda de libros en la web:**
 
-HU001 Barra de busqueda de libros.
+_HU001 Barra de busqueda de libros._
 
 HU002 Vista previa del libro.
 
