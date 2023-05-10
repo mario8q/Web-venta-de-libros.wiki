@@ -1,1 +1,1 @@
-Welcome to the Web-venta-de-libros wiki!
+Bienvenido a la web de venta de libros.
