@@ -1,8 +1,8 @@
 > **Identificador**: HU001
-> ------------------------------> 
+> ------------------------------------------ 
 > **Nombre**: Barra de búsqueda de libros.
 > ------------------------------------------
-> **Descripción**: Yo como usuario de la web de venta de libros, quiero poder buscar libros por título, autor o ISBN para descubrir los títulos que hay disponibles en la web.
+> **Descripción**: Yo como usuario de la web de venta de libros, quiero poder buscar libros por título, autor o ISBN para descubrir los títulos que hay > > disponibles en la web.
 > ------------------------------------------------------------------------------------------------------------------------------------------------------
 > **Criterios de aceptación**: 
 > * El sistema cuenta con una barra de búsqueda donde se pueda ingresar datos como título, autor o ISBN.
@@ -19,4 +19,4 @@
 > -----------------------------------------------------------------------------------------------------------------------------------------------------
 > **Wireframe**:
 > ![image](https://github.com/mario8q/Web-venta-de-libros/assets/132839142/f4579507-8081-456c-b7c2-74f0707bf636)
-> ***
+> 
