@@ -6,7 +6,7 @@ _**REQUISITOS FUNCIONALES - HISTORIAS DE USUARIO**_
 
 * **RF001 Búsqueda de libros en la web:**
 
-https://github.com/mario8q/Web-venta-de-libros/wiki/HU001 Barra de busqueda de libros.
+HU001 Barra de busqueda de libros.
 
 HU002 Vista previa del libro.
 
