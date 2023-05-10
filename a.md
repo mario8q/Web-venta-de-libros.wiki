@@ -1,5 +1,5 @@
 > **Identificador**: HU001
-> ------------------------------
+> ------------------------------> 
 > **Nombre**: Barra de búsqueda de libros.
 > ------------------------------------------
 > **Descripción**: Yo como usuario de la web de venta de libros, quiero poder buscar libros por título, autor o ISBN para descubrir los títulos que hay disponibles en la web.
