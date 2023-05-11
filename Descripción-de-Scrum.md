@@ -1,3 +1,3 @@
-_**SCRUM**_
-
-Es un marco para la gestión ágil de proyectos. Se enfoca principalmente en entregar valor de forma iterativa e incremental, esto a través de un enfoque colaborativo y autodirigido. Scrum se basa en tres roles principales muy importantes: Product Owner, Scrum Master y Development Team, y utiliza artefactos específicos para guiar y administrar el trabajo del equipo de manera que se obtengan mejores resultados incentivando la eficiencia. Scrum es muy  utilizado en la industria del software por su gran flexibilidad y fácil implementación, esto quiere decir que se puede aplicar a cualquier tipo de proyecto que requiera un enfoque de gestión ágil.
+|_**SCRUM**_|
+|---|
+|Es un marco para la gestión ágil de proyectos. Se enfoca principalmente en entregar valor de forma iterativa e incremental, esto a través de un enfoque colaborativo y autodirigido. Scrum se basa en tres roles principales muy importantes: Product Owner, Scrum Master y Development Team, y utiliza artefactos específicos para guiar y administrar el trabajo del equipo de manera que se obtengan mejores resultados incentivando la eficiencia. Scrum es muy  utilizado en la industria del software por su gran flexibilidad y fácil implementación, esto quiere decir que se puede aplicar a cualquier tipo de proyecto que requiera un enfoque de gestión ágil.|
